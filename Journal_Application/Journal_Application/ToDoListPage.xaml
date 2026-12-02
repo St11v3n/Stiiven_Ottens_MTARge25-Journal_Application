@@ -24,7 +24,29 @@
                 </Label>
 
             </HorizontalStackLayout>
-            
+
+            <HorizontalStackLayout HorizontalOptions="Center"
+                                   Margin="0, 0, 0, 40"
+                                   Spacing="20">
+
+                <Label Text="Description: ">
+
+
+                </Label>
+
+                <Entry Placeholder="Description"
+                       HeightRequest="20">
+
+                </Entry>
+
+                <Button Text="Submit"
+                        BackgroundColor="Gray"
+                        TextColor="Black">
+
+                </Button>
+
+            </HorizontalStackLayout>
+
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
