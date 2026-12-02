@@ -47,6 +47,28 @@
 
             </HorizontalStackLayout>
 
+            <HorizontalStackLayout HorizontalOptions="Center"
+                                   Margin="0, 0, 0, 40"
+                                   Spacing="20">
+
+                <Label Text="Start time: ">
+
+                </Label>
+
+                <TimePicker>
+
+                </TimePicker>
+
+                <Label Text="End time:">
+
+                </Label>
+
+                <TimePicker>
+
+                </TimePicker>
+
+            </HorizontalStackLayout>
+
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
