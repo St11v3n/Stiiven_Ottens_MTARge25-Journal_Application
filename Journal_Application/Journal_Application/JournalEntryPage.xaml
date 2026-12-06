@@ -3,63 +3,6 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Journal_Application.JournalEntryPage">
 
-    <ScrollView>
-        <VerticalStackLayout>
-            <HorizontalStackLayout HorizontalOptions="Center"
-                                   Margin="0, 20"
-                                   >
-
-
-                <Label Text ="Journal entries"
-                       Margin="20,0"
-                       FontSize="30"
-                       TextColor="Black">
-
-                </Label>
-
-
-                <Label Text="To-do list"
-                       FontSize="30"
-                       TextColor="Black">
-
-                </Label>
-
-
-
-            </HorizontalStackLayout>
-            <VerticalStackLayout Spacing="25">
-
-                <Entry Placeholder="Write the title of the entry here...."
-                       WidthRequest="650"
-                       HorizontalTextAlignment="Center"
-                       FontSize="18">
-
-                </Entry>
-
-                <Button Text="Submit"
-                        HorizontalOptions="Center"
-                        WidthRequest="100"
-                        BackgroundColor="gray"
-                        TextColor="black">
-
-                </Button>
-
-                <Border     WidthRequest="650"
-                            MinimumHeightRequest="750"
-                            Padding="40" >
-
-                    <Editor AutoSize="TextChanges"
-                            Placeholder="Write your main text here..."
-                            BackgroundColor="Transparent"
-                            FontSize="18">
-
-                    </Editor>
-
-                </Border>
-
-
-            </VerticalStackLayout>
-        </VerticalStackLayout>
-    </ScrollView>    
+    
 
 </ContentPage>
